@@ -11,6 +11,7 @@ Repositório dedicada às atividades, exercícios práticos e materiais de estud
 - `Atividade_7.ipynb` — Método iterativo de Gauss-Seidel (tol = 1e-5, critério $\|x^{(k)} - x^{(k-1)}\|_\infty < 10^{-5}$, convergência em 6 iterações para $x \approx 1$, $y \approx 2$, $z \approx -1$), tabela por iteração e gráficos de evolução das incógnitas e do erro em escala logarítmica (com parte manuscrita em Atividade_7_CN_parte_manuscrita.pdf).
 - `Atividade_7_CN_parte_manuscrita.pdf` — Resolução/parte manuscrita referente à Atividade 7.
 - `Minha_Literatura_Matematica` - Poema sobre a matematica de Millôr Fernandes.
+- `Stencil comandos básicos em python` - Resumo dos principais comandos básicos do Python.
 
 ### Interpolação Polinomial
 - `atividade_explanatoria_interpolacao_polinomial.ipynb` — 

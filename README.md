@@ -21,6 +21,27 @@ Notebook explicativo (298 KB, criado no Colab) sobre interpolação polinomial, 
 - Principais bibliotecas utilizadas nos notebooks `NumPy`, `SciPy`, `Matplotlib`, `SymPy`
 
 ## Como Executar os Notebooks
+
+Você pode rodar os arquivos `.ipynb` diretamente no navegador pelo **Google Colab** (sem instalar nada na máquina) ou baixar o repositório para executar localmente no **Jupyter Notebook** ou **VS Code**.
+
+### Opção 1: Google Colab (direto no navegador)
+1. Acesse o [Google Colab](https://colab.research.google.com).
+2. Vá em **Arquivo > Abrir notebook**, clique na aba **GitHub** e cole a URL do repositório:
+   ```
+   [https://github.com/LucaWata/Calculo_Numerico](https://github.com/LucaWata/Calculo_Numerico)
+
+### Opção 2: Execução local (Git + Jupyter / VS Code)
 1. Clone este repositório:
-   ```bash
-   git clone [https://github.com/LucaWata/Calculo_Numerico.git](https://github.com/LucaWata/Calculo_Numerico.git)
+   ````
+   git clone [https://github.com/LucaWata/Calculo_Numerico.git] https://github.com/LucaWata/Calculo_Numerico.git)
+2. Acesse a pasta do projeto:
+   cd Calculo_Numerico
+3. Crie e ative um ambiente virtual Python:
+   python -m venv .venv
+   source .venv/bin/activate (Linux/macOS)
+   .venv\Scripts\Activate.ps1 (Windows (PowerShell))
+4. Instale as bibliotecas nos notebooks:
+   pip install numpy matplotlib scipy sympy pandas ipywidgets pillow jupyter
+5. Abra a pasta no VS Code ou inicie no Jupyter Notebook no terminal:
+   jupyter notebook
+6. Abra o arquivo .ipynb desejado e execute as células em ordem com `Shift` + `Enter`
